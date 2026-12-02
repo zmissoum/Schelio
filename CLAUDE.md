@@ -37,3 +37,7 @@ Chrome extension (Manifest V3) — interactive ERD viewer for Salesforce.
 ## Testing
 
 No automated tests. Test by loading the extension in Chrome developer mode and connecting to a Salesforce org.
+
+## Agent team
+
+Claude Code sub-agents in `.claude/agents/` (`claude --agent pm-margaux` to start from the project manager): `pm-margaux` (batch brief in the PR description, hand-off), `dev-front-lea` (code), `qa-sami` (checks and manual test plan, tests only), `revue-victor` and `secu-ines` (read-only reviews), `doc-jules` (docs). All use the session's model; only the project manager launches other agents. Left to the founder: merging into `main`, Chrome Web Store publication, public texts (README, store listing, privacy policy, posts), and any test against a real Salesforce org.
